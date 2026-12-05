@@ -295,5 +295,3 @@ GitHub: https://github.com/Sowjanya53295/DevGuideAI
 ### Education Domain
 ![Education Domain](screenshots/education.png)
 
-### Business and HR Domain
-![Business and HR Domain](screenshots/hr.png)
