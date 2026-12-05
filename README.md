@@ -275,23 +275,24 @@ GitHub: https://github.com/Sowjanya53295/DevGuideAI
 ## Application Screenshots
 
 ### Login
-![Login](screenshots/login.png)
+![Login](screenshots/01-login.png)
 
 ### Registration
-![Registration](screenshots/register.png)
+![Registration](screenshots/02-register.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/03-dashboard.png)
 
 ### Document Upload
-![Document Upload](screenshots/docs.png)
+![Document Upload](screenshots/04-document-upload.png)
 
 ### Uploaded Documents
-![Uploaded Documents](screenshots/documents.png)
+![Uploaded Documents](screenshots/05-documents-list.png)
 
 ### Chat
-![Chat](screenshots/chat.png)
+![Chat](screenshots/06-chat.png)
 
 ### Education Domain
-![Education Domain](screenshots/education.png)
+![Education Domain](screenshots/07-education-domain.png)
+
 
