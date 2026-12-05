@@ -1,0 +1,61 @@
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+secrets/
+*.pem
+*.key
+
+# Java / Maven
+**/target/
+*.class
+*.jar
+*.war
+
+# Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.local
+
+# Runtime logs
+*.log
+logs/
+
+# Uploaded documents and local storage
+/storage/
+/backend/storage/
+
+# Local backups and development tools
+/phase6-backup/
+/tools/
+
+# Temporary root-level test files
+/business-hr-test.txt
+/career-test.txt
+/education-test.txt
+/empty-test.txt
+/fake-pdf.pdf
+/general-test.txt
+/invalid-upload.exe
+/oversized-test.txt
+/phase5-test.pdf
+/phase5-test.txt
+/phase5-upload.log
+/phase6-dependencies.txt
+/phase6-embedding-test.txt
+/phase6-runtime.log
+/test-document.exe
+/test-document.txt
+/vector-cleanup-test.txt
+
+# IDE and operating system
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
