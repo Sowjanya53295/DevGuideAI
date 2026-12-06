@@ -1,4 +1,4 @@
-﻿# DevGuide AI – Multi-Domain AI Knowledge Assistant
+﻿# DevGuide AI – GenAI-Powered Multi-Domain Knowledge Assistant
 
 DevGuide AI is a document-grounded AI knowledge assistant. Users can upload documents, organize them by domain, and ask natural-language questions about their uploaded content.
 
@@ -294,5 +294,6 @@ GitHub: https://github.com/Sowjanya53295/DevGuideAI
 
 ### Education Domain
 ![Education Domain](screenshots/07-education-domain.png)
+
 
 
